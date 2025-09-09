@@ -17,3 +17,11 @@ load('supplyABC.mat');
 eta0 = [0,0,0,0,0,0]';
 % Initial velocity u, v, w, p, q, r
 nu0 = [0,0,0,0,0,0]';
+
+% Current (North - East)
+mu1 = 0.00001; w1 = 0.00000005;
+mu2 = 0.000001; w2 = 0.0000005;
+
+% params for sim1
+V_c = 0.5;
+psi_c = deg2rad(270); %flows towards N/E
