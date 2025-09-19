@@ -22,7 +22,6 @@ nu0 = [0,0,0,0,0,0]';
 % params for sim1
 V_c = 0.5;
 psi_c = deg2rad(90); %flows towards N/E
-Ubar_10 = 10;
 psi_w = deg2rad(180);
 V_wind = 10;
 
@@ -32,6 +31,7 @@ mu2 = 0.000001; w2 = 0.0000005;
 
 % Wind
 % mean wind velocity
+Ubar_10 = 10;
 kappa_wind = 0.003;
 z0 = 10*exp(-2/(5*sqrt(kappa_wind)));
 z = 3; %unsure about this param
